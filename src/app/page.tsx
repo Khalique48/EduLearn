@@ -371,7 +371,7 @@ export default function Home() {
               &copy; {new Date().getFullYear()} EduLearn. All rights reserved.
             </p>
             <p className="text-slate-400 text-sm mt-4 md:mt-0">
-              Built with Next.js, TypeScript, and MongoDB | House of Edtech Assignment
+              Built By Abdul Khalique. 
             </p>
           </div>
         </div>
