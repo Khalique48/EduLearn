@@ -85,9 +85,9 @@ export async function PUT(
         {
           success: false,
           error: 'Validation failed',
-          details: error.errors.map((e) => ({
-            field: e.path.join('.'),
-            message: e.message,
+          details: error.issues.map((issue) => ({
+            field: issue.path.join('.'),
+            message: issue.message,
           })),
         },
         { status: 400 }

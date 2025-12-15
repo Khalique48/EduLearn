@@ -37,12 +37,24 @@ const categories = [
   "DevOps",
 ];
 
-const initialFormState = {
+type CourseLevel = "Beginner" | "Intermediate" | "Advanced";
+
+interface FormState {
+  title: string;
+  description: string;
+  instructor: string;
+  duration: string;
+  level: CourseLevel;
+  category: string;
+  price: number;
+}
+
+const initialFormState: FormState = {
   title: "",
   description: "",
   instructor: "",
   duration: "",
-  level: "Beginner" as const,
+  level: "Beginner",
   category: "Web Development",
   price: 0,
 };
@@ -301,8 +313,8 @@ export default function ManageCoursesPage() {
                     <Label>Level</Label>
                     <Select
                       value={formData.level}
-                      onValueChange={(value: "Beginner" | "Intermediate" | "Advanced") =>
-                        setFormData({ ...formData, level: value })
+                      onValueChange={(value) =>
+                        setFormData({ ...formData, level: value as CourseLevel })
                       }
                     >
                       <SelectTrigger>
