@@ -353,12 +353,12 @@ export default function Home() {
               <h3 className="font-bold text-lg mb-4">Connect With Me</h3>
               <ul className="space-y-2">
                 <li>
-                  <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors flex items-center space-x-2">
+                  <a href="https://github.com/Khalique48" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors flex items-center space-x-2">
                     <span>GitHub Profile</span>
                   </a>
                 </li>
                 <li>
-                  <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors flex items-center space-x-2">
+                  <a href="https://www.linkedin.com/in/abdul-khalique-228470191/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors flex items-center space-x-2">
                     <span>LinkedIn Profile</span>
                   </a>
                 </li>
